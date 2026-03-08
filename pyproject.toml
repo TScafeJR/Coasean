@@ -1,0 +1,25 @@
+[project]
+name = "blackjack-arena"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "psycopg[binary,pool]>=3.1",
+    "pgvector>=0.2",
+    "numpy>=1.24",
+    "python-dotenv>=1.0",
+    "click>=8.1",
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.27",
+    "structlog>=23.1",
+    "colorama>=0.4",
+]
+
+[project.scripts]
+blackjack-arena = "blackjack_arena.cli:cli"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
